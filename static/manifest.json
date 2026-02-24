@@ -1,0 +1,19 @@
+{
+  "name": "SMART DOCTOR - AI Diagnosis System",
+  "short_name": "SMART DOCTOR",
+  "description": "AI-Assisted Medical Diagnosis System for Nyanza Region, Kenya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/static/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"]
+}
